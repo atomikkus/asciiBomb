@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascii-dome"
+version = "1.0.0"
+description = "A Python package for displaying ASCII art of a dome structure with advanced color mixing"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [
+    {name = "Satya Prakash", email = "satya@example.com"}
+]
+keywords = ["ascii", "art", "dome", "terminal", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/satyaprakash/ascii-dome"
+Repository = "https://github.com/satyaprakash/ascii-dome"
+"Bug Tracker" = "https://github.com/satyaprakash/ascii-dome/issues"
+
+[project.scripts]
+ascii-dome = "ascii_dome.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ascii_dome*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py37"
